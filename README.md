@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/Parth06102006/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Parth06102006/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Parth06102006/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Parth06102006/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/Parth06102006/DSA/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2833-furthest-point-from-origin](https://github.com/Parth06102006/DSA/tree/master/2833-furthest-point-from-origin) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Parth06102006/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/Parth06102006/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Parth06102006/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/Parth06102006/DSA/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Parth06102006/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Parth06102006/DSA/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/Parth06102006/DSA/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/Parth06102006/DSA/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/Parth06102006/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Parth06102006/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Parth06102006/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2301-match-substring-after-replacement](https://github.com/Parth06102006/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Parth06102006/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Parth06102006/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Parth06102006/DSA/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -959,4 +962,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Parth06102006/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Parth06102006/DSA/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Parth06102006/DSA/tree/master/0802-find-eventual-safe-states) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Parth06102006/DSA/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
